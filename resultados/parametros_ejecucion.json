@@ -1,0 +1,42 @@
+{
+  "modo": "experimento",
+  "semilla": 2026,
+  "configuracion": {
+    "ep_regresion": 1000,
+    "ep_logistica": 2000,
+    "ep_poisson1d": 5000,
+    "ep_poisson2d": 6000,
+    "n_poisson2d": 75,
+    "n_reg": [
+      10,
+      20,
+      40,
+      80,
+      160,
+      320,
+      640
+    ],
+    "semillas": [
+      2026,
+      2027,
+      2028
+    ],
+    "adam_reg": 4000,
+    "lbfgs_reg": 350,
+    "n_benchmark": [
+      10,
+      20,
+      30,
+      40,
+      60,
+      80
+    ],
+    "ep_benchmark_pinn": 4000,
+    "n_evaluacion": 101
+  },
+  "dispositivo": "cuda",
+  "shin_protocolo": "articulo",
+  "alpha_holder": 1.0,
+  "torch": "2.11.0+cu130",
+  "numpy": "2.1.3"
+}

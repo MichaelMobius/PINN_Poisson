@@ -1,0 +1,4 @@
+n,m,grado_q,residuo_nodal_max,error_relativo_L2_malla,max_grad_laplaciano_malla,diferencia_circuito_cuadratico,capas_ocultas_mlp,ancho_maximo_mlp,max_diferencia_mlp_polinomio
+2,4,7,5.7910023e-85,0.0001952382,62.266419,0.0,20,8,6.43445e-86
+3,9,11,5.1475576e-85,1.2721016e-8,62.013775,3.2172e-86,28,8,4.02153e-86
+4,16,15,7.7213364e-85,6.610853e-13,62.012555,3.2172e-86,36,8,2.25206e-85

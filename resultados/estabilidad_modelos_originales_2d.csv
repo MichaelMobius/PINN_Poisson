@@ -1,0 +1,3 @@
+J_PDE_test,residuo_max_test,error_max_test,defecto_frontera_max,cota_estabilidad_evaluada,error_L2_rel,error_H1_rel,n_eval_lado,puntos_eval,tipo_cota,tipo,origen,N
+0.0006757454278083966,0.8189593553543091,0.011068522930145264,0.011068522930145264,0.4205482006072998,0.002351747134349631,0.0051888516304965,201,40401,maximos_discretos_no_certificados,con_datos,entrenamiento_original,75
+0.0027279733884175523,1.321149468421936,0.034977786242961884,0.034977786242961884,0.6955525204539299,0.005467021704406436,0.012075563824929275,201,40401,maximos_discretos_no_certificados,sin_datos,entrenamiento_original,75

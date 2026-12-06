@@ -1,0 +1,21 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "cuda_disponible": true,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "dtype_2d": "torch.float32",
+  "dtype_shin": "torch.float64",
+  "modo": "experimento",
+  "revision": "revision_v2_20261029",
+  "semilla": 2026,
+  "shin_protocolo": "articulo",
+  "shin_version_objetivo": "v2_lambda_Nf_y_maximo_lote_documentado",
+  "barrido_2d_activo": true,
+  "diagnostico_shin_activo": true,
+  "scipy": "1.16.3",
+  "fipy": "4.0.3",
+  "skfem": "12.0.2"
+}

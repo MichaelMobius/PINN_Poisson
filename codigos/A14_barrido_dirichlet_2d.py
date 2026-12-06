@@ -107,7 +107,7 @@ if EJECUTAR_BARRIDO_2D:
                 red,m,h,firma=entrenar_poisson_2d_revisado(
                     N,semilla,fuerte,BARRIDO_ADAM,BARRIDO_LBFGS)
                 resultados_barrido.append(m)
-                guardar_csv('convergencia_poisson2d_revisada.csv',resultados_barrido)
+                guardar_csv('convergencia_poisson2d.csv',resultados_barrido)
                 print(f'N={N:3d} semilla={semilla} fuerte={fuerte} '
                       f'L2={m["error_L2_rel"]:.3e}, H1={m["error_H1_rel"]:.3e}, '
                       f'max_err={m["error_max_test"]:.3e}, max_r={m["residuo_max_test"]:.3e}')

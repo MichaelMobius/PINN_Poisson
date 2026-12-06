@@ -1,3 +1,4 @@
+# Versiones minimas orientativas; no son el registro de la ejecucion original.
 torch>=2.2
 numpy>=1.26
 scipy>=1.11
